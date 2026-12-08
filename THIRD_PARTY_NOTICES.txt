@@ -6123,9 +6123,9 @@ Declared license: MIT OR Apache-2.0
 --- LICENSE-MIT: word for word the text of portable-atomic 1.15.0 (LICENSE-MIT) above ---
 
 ========================================================================
-serde_json 1.0.154
+serde_json 1.0.157
 Rust/WASM (includes build dependencies)
-https://crates.io/crates/serde_json/1.0.154
+https://crates.io/crates/serde_json/1.0.157
 Declared license: MIT OR Apache-2.0
 
 --- LICENSE-APACHE: word for word the text of audio-codec-algorithms 0.8.1 (LICENSE-APACHE) above ---
